@@ -222,7 +222,7 @@ class Nodos:
             d = s.n('CameraData').outputs['View Distance']; x = s.m('DIVIDE', s.m('MAXIMUM', s.m('SUBTRACT', d, NIEBLA['ini']), 0.), NIEBLA['largo'])
             f = s.m('MULTIPLY', s.m('SUBTRACT', 1., s.m('EXPONENT', s.m('MULTIPLY', x, -1.))), NIEBLA['tope'])
             f = s.m('MULTIPLY', f, s.n('LightPath').outputs['Is Camera Ray'])
-            e = s.n('Emission', None, Color=NIEBLA['color'], Strength=1.)
+            e = s.n('Emission', None, Color=NIEBLA['color'], Strength=1.); e.name = 'niebla'
             sh = s.n('MixShader', None, i0=f, i1=sh, i2=e.outputs[0]).outputs[0]
         s.n('OutputMaterial', None, Surface=sh)
 

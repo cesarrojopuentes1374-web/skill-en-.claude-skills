@@ -5,7 +5,7 @@ from comun import *
 PIELES = ['#F2C29B', '#D99A6C', '#9A6240', '#6B4028', '#F7D7B8']
 ROPAS = [('#E2352B', '#2B3A67'), ('#F2A81D', '#5A3A25'), ('#1E9E8F', '#30343F'), ('#7B45C4', '#3B2A55'), ('#2F7FE0', '#26365C'), ('#EC5C9A', '#4A2C4F'), ('#59B044', '#4E3B28'), ('#F06A28', '#2F4858')]
 GORROS = ['pompon', 'orejeras', 'capucha', 'pelo', 'ushanka', 'casco', 'pelo_largo', 'pompon']
-POSE0 = dict(incl=0., cab=0., cabz=0., bi=(8, 0), bd=(8, 0), pi=(0, 0), pd=(0, 0), dz=0., abre=3., abd=None, abi=None, giro=0., cruza=0.)
+POSE0 = dict(incl=0., cab=0., cabz=0., bi=(8, 0), bd=(8, 0), pi=(0, 0), pd=(0, 0), dz=0., abre=3., abd=None, abi=None, giro=0., cruza=0., risa=0.)
 def personaje(m, v=0, pose=None, herr=None, seg=0, falda=False, esc=1., mochila=True, det=False, gorro=None, ropa=None, piel=None, pantalon=None, pelo=None, bufanda=None):
     """altura ~1,8 m; mira a -Y; pose en grados (hombro, codo)/(cadera, rodilla); positivo = hacia delante. Suelo en z=0"""
     P = dict(POSE0); P.update(pose or {}); R1 = ropa or ROPAS[v % 8][0]; R2 = pantalon or ROPAS[v % 8][1]; pl = piel or PIELES[(v * 3) % 5]; g = gorro or GORROS[v % 8]; pe = pelo or ['#2B1B14', '#6B3A1E', '#C98A3A', '#1A1A22'][v % 4]; bu = bufanda or ROPAS[(v + 3) % 8][0]
@@ -42,7 +42,7 @@ def personaje(m, v=0, pose=None, herr=None, seg=0, falda=False, esc=1., mochila=
                 if 1:   # cara
                     for s in (-1, 1):
                         cj((s * .11, -.243, .28), (.075, .02, .125), '#17130F', .008); cj((s * .095, -.254, .315), (.026, .01, .035), '#FFFFFF', 0); cj((s * .115, -.243, .385), (.12, .025, .032), pe, .005)
-                    cj((0, -.243, .145), (.16, .02, .035), '#7A2A22', .005); cj((0, -.25, .22), (.06, .05, .05), pl, .015)
+                    cj((0, -.243, .145), (.16, .02, .035), '#7A2A22', .005); [cj((q * .095, -.243, .168), (.04, .02, .05), '#7A2A22', .005) for q in (-1, 1) if P['risa'] > .5]; cj((0, -.25, .22), (.06, .05, .05), pl, .015)
                 g0(cj, m, g, pe, bu, R1, det)
     return C
 def pico(m, L, C, esc=1.):
