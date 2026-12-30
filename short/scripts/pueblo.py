@@ -313,7 +313,7 @@ def plano4(t):
     P = mezcla(dict(manos(t, sopla), incl=34, dz=0., pi=(62, 105), pd=(20, 95)), dict(bi=(62, 22), bd=(62, 22), cruza=10, incl=6, cab=0, dz=0., pi=(0, 0), pd=(0, 0)), s01(2.2, 2.9, t)); P['cabz'] = 32 * math.sin((t - 2.9) * 1.7) * s01(2.9, 3.2, t) * (1 - s01(5.4, 6, t))
     P['risa'] = float(t > 7.3); actor(1, (-.78, .5, 0), hacia(.78, -.62), P, 'nilo', .78, **NILO)
     brasa.hide_render = ll > .1; pon(brasa, T(-.12, .02, .45) @ S(.08 * (1 + .5 * sopla)))
-    halo.hide_render = ll <= 0; visible(chispas, ll > 0); fl = 1 + .10 * math.sin(T4 * 13) + .06 * math.sin(T4 * 29 + 1); g1 = min(g, 1.); L_FUEGO.data.energy = 190 * g * fl + 14 * (1 + sopla) * (1 - g1) if ll > 0 else 14 * (1 + sopla)   # la brasa cede el paso a la llama sin apagón; L_ALTA.data.energy = 620 * g * fl if ll > 0 else 0
+    halo.hide_render = ll <= 0; visible(chispas, ll > 0); fl = 1 + .10 * math.sin(T4 * 13) + .06 * math.sin(T4 * 29 + 1); g1 = min(g, 1.); L_FUEGO.data.energy = 190 * g * fl + 14 * (1 + sopla) * (1 - g1) if ll > 0 else 14 * (1 + sopla); L_ALTA.data.energy = 620 * g * fl if ll > 0 else 0
     L_FUEGO.location = (.05 * math.sin(T4 * 9), .05 * math.cos(T4 * 11), .62 + .83 * g1)
     if ll > 0:
         m = Malla()
