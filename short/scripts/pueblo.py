@@ -313,8 +313,8 @@ def plano4(t):
     P = mezcla(dict(manos(t, sopla), incl=34, dz=0., pi=(62, 105), pd=(20, 95)), dict(bi=(62, 22), bd=(62, 22), cruza=10, incl=6, cab=0, dz=0., pi=(0, 0), pd=(0, 0)), s01(2.2, 2.9, t)); P['cabz'] = 32 * math.sin((t - 2.9) * 1.7) * s01(2.9, 3.2, t) * (1 - s01(5.4, 6, t))
     P['risa'] = float(t > 7.3); actor(1, (-.78, .5, 0), hacia(.78, -.62), P, 'nilo', .78, **NILO)
     brasa.hide_render = ll > .1; pon(brasa, T(-.12, .02, .45) @ S(.08 * (1 + .5 * sopla)))
-    halo.hide_render = ll <= 0; visible(chispas, ll > 0); fl = 1 + .10 * math.sin(T4 * 13) + .06 * math.sin(T4 * 29 + 1); L_FUEGO.data.energy = 190 * g * fl if ll > 0 else 14 * (1 + sopla); L_ALTA.data.energy = 620 * g * fl if ll > 0 else 0
-    L_FUEGO.location = (.05 * math.sin(T4 * 9), .05 * math.cos(T4 * 11), 1.45 if ll > 0 else .62)
+    halo.hide_render = ll <= 0; visible(chispas, ll > 0); fl = 1 + .10 * math.sin(T4 * 13) + .06 * math.sin(T4 * 29 + 1); g1 = min(g, 1.); L_FUEGO.data.energy = 190 * g * fl + 14 * (1 + sopla) * (1 - g1) if ll > 0 else 14 * (1 + sopla)   # la brasa cede el paso a la llama sin apagón; L_ALTA.data.energy = 620 * g * fl if ll > 0 else 0
+    L_FUEGO.location = (.05 * math.sin(T4 * 9), .05 * math.cos(T4 * 11), .62 + .83 * g1)
     if ll > 0:
         m = Malla()
         for i in range(7):
@@ -323,8 +323,8 @@ def plano4(t):
                 x, y = r * math.cos(a), r * math.sin(a); d = (1 - e) * .16; lengua(m, x + p[0] / 9 * d, y + p[1] / 5 * d, al * .88 * e, (.19 if i < 6 else .24) * e * min(1, g) + .001, T4, i * 1.3, mat)
         suelta('llamas', m.datos(nombre='llamas'), None, T(0, 0, .14)).visible_shadow = False
         for i, c in enumerate(chispas):
-            u = (ll * (.35 + .02 * (i % 7)) + i * .618) % 1; c.hide_render = ll < u * 2; pon(c, T(.25 * math.sin(i * 7) + .35 * u * math.sin(T4 * 2 + i), .25 * math.cos(i * 5) + .3 * u * math.cos(T4 * 1.7 + i), .6 + 2.6 * u) @ S(.022 * (1 - u) + .003))
-        pon(halo, T(0, -.05, .75) @ R('x', -8) @ S(2.0 * g * fl))
+            u = (ll * (.35 + .02 * (i % 7)) + i * .618) % 1; c.hide_render = ll < .2 + u * 2; pon(c, T(.25 * math.sin(i * 7) + .35 * u * math.sin(T4 * 2 + i), .25 * math.cos(i * 5) + .3 * u * math.cos(T4 * 1.7 + i), .6 + 2.6 * u) @ S(.022 * (1 - u) + .003))
+        pon(halo, T(0, -.05, .30 + .45 * g1) @ R('x', -8) @ S(2.0 * g * fl))
     ka = s01(3.6, 6.8, t)
     if ka > 0: actor(3, (1.05, 1.25 + 14 * (1 - ka), 0), hacia(-1.05, -1.25) * ka, mezcla(paso(t * 7, 22 * (0 < ka < 1)), dict(bi=(64, 18), bd=(64, 18), cruza=8, incl=8, risa=1.), s01(6.6, 7.2, t)), 'abuela', .92, **ABU)
     for w in VEC:
