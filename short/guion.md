@@ -1,6 +1,6 @@
 # El pueblo donde nadie puede encender un fuego
 
-Duración prevista: unos 22 s (54 palabras). Pendiente de visto bueno.
+Duración prevista: unos 22 s (54 palabras). Guion aprobado.
 
 1. **(0-5 s)** «En este pueblo nieva todo el año, y nadie puede encender un fuego.»
    La cámara baja entre la nevada hasta la plaza: tejados cargados de nieve y vecinos abrigados.

@@ -78,7 +78,7 @@ class Malla:
         for i in range(n):
             a, b = P[i], P[(i + 1) % n]; e = b - a; nn = (e[1], 0, -e[0])
             if e @ e < 1e-12: continue
-            k = len(v); v += [(a[0], y0, a[1]), (a[0], y1, a[1]), (b[0], y1, b[1]), (b[0], y0, b[1])]; N += [nn] * 4; q.append((k, k + 1, k + 2, k + 3)[::-1])
+            k = len(v); v += [(a[0], y0, a[1]), (a[0], y1, a[1]), (b[0], y1, b[1]), (b[0], y0, b[1])]; N += [nn] * 4; q.append((k, k + 1, k + 2, k + 3))
         s.add(v, N, q, (), mat)
     def anillo(s, r0, r1, a0, a1, y0, y1, mat='rojo', n=24, c=(0, 0)):
         """sector de corona en plano XZ, extruido en Y"""

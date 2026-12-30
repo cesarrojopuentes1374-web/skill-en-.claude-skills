@@ -17,6 +17,7 @@ S = []
 for i, p in enumerate(P):
     a = round(p["inicio"] * FPS); b = round(P[i + 1]["inicio"] * FPS) if i + 1 < len(P) else len(F)
     if i + 1 < len(P) and b - p["fin"] * FPS > 11: b = round(p["fin"] * FPS) + 4
+    if i + 1 == len(P): b = min(len(F), round(p["fin"] * FPS) + 10)   # la última palabra no se queda hasta el final
     S.append((cartel(p["palabra"].strip(".,:;")), a, b))
 REB = [.55, .92, 1.10, 1.05, .985, 1.0]; ff = None
 for n, ruta in enumerate(F):

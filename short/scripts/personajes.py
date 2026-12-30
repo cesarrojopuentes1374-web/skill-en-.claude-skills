@@ -5,7 +5,7 @@ from comun import *
 PIELES = ['#F2C29B', '#D99A6C', '#9A6240', '#6B4028', '#F7D7B8']
 ROPAS = [('#E2352B', '#2B3A67'), ('#F2A81D', '#5A3A25'), ('#1E9E8F', '#30343F'), ('#7B45C4', '#3B2A55'), ('#2F7FE0', '#26365C'), ('#EC5C9A', '#4A2C4F'), ('#59B044', '#4E3B28'), ('#F06A28', '#2F4858')]
 GORROS = ['pompon', 'orejeras', 'capucha', 'pelo', 'ushanka', 'casco', 'pelo_largo', 'pompon']
-POSE0 = dict(incl=0., cab=0., cabz=0., bi=(8, 0), bd=(8, 0), pi=(0, 0), pd=(0, 0), dz=0., abre=3., abd=None, abi=None, giro=0.)
+POSE0 = dict(incl=0., cab=0., cabz=0., bi=(8, 0), bd=(8, 0), pi=(0, 0), pd=(0, 0), dz=0., abre=3., abd=None, abi=None, giro=0., cruza=0.)
 def personaje(m, v=0, pose=None, herr=None, seg=0, falda=False, esc=1., mochila=True, det=False, gorro=None, ropa=None, piel=None, pantalon=None, pelo=None, bufanda=None):
     """altura ~1,8 m; mira a -Y; pose en grados (hombro, codo)/(cadera, rodilla); positivo = hacia delante. Suelo en z=0"""
     P = dict(POSE0); P.update(pose or {}); R1 = ropa or ROPAS[v % 8][0]; R2 = pantalon or ROPAS[v % 8][1]; pl = piel or PIELES[(v * 3) % 5]; g = gorro or GORROS[v % 8]; pe = pelo or ['#2B1B14', '#6B3A1E', '#C98A3A', '#1A1A22'][v % 4]; bu = bufanda or ROPAS[(v + 3) % 8][0]
@@ -31,7 +31,7 @@ def personaje(m, v=0, pose=None, herr=None, seg=0, falda=False, esc=1., mochila=
                 cj((0, -.20, TOR * .55), (.05, .02, TOR * .8), '#EFE6DA', .01); [cj((s * .2, .2, .36), (.05, .03, .5), '#3A2418', .01) for s in (-1, 1)] if mochila else None
             if mochila: cj((0, .30, .33), (.46, .26, .44), R2, .06); cj((0, .30, .60), (.50, .2, .16), bu, .07)
             for s, a, ab in ((-1, P['bi'], P['abi']), (1, P['bd'], P['abd'])):
-                with m.push(T(s * .47, 0, TOR - .1), R('y', -s * (P['abre'] if ab is None else ab)), R('x', -a[0])):
+                with m.push(T(s * .47, 0, TOR - .1), R('y', -s * (P['abre'] if ab is None else ab)), R('z', -s * P['cruza']), R('x', -a[0])):
                     cj((0, 0, -.13), (.27, .31, .38), R1, .07)
                     with m.push(T(0, 0, -BR / 2), R('x', -a[1])):
                         cj((0, 0, -.06), (.26, .30, .26), R1, .06); cj((0, 0, -.17), (.30, .34, .08), '#EFE6DA', .035); cj((0, 0, -BR / 2 + .03), (.25, .28, .20), bu, .06)

@@ -1,0 +1,272 @@
+[
+ {
+  "palabra": "En",
+  "inicio": 0.0,
+  "fin": 0.66
+ },
+ {
+  "palabra": "este",
+  "inicio": 0.66,
+  "fin": 0.84
+ },
+ {
+  "palabra": "pueblo",
+  "inicio": 0.84,
+  "fin": 1.02
+ },
+ {
+  "palabra": "nieva",
+  "inicio": 1.02,
+  "fin": 1.36
+ },
+ {
+  "palabra": "todo",
+  "inicio": 1.36,
+  "fin": 1.6
+ },
+ {
+  "palabra": "el",
+  "inicio": 1.6,
+  "fin": 1.8
+ },
+ {
+  "palabra": "año",
+  "inicio": 1.8,
+  "fin": 2.02
+ },
+ {
+  "palabra": "y",
+  "inicio": 2.02,
+  "fin": 2.38
+ },
+ {
+  "palabra": "nadie",
+  "inicio": 2.38,
+  "fin": 2.6
+ },
+ {
+  "palabra": "puede",
+  "inicio": 2.6,
+  "fin": 2.86
+ },
+ {
+  "palabra": "encender",
+  "inicio": 2.86,
+  "fin": 3.18
+ },
+ {
+  "palabra": "un",
+  "inicio": 3.18,
+  "fin": 3.36
+ },
+ {
+  "palabra": "fuego.",
+  "inicio": 3.36,
+  "fin": 3.54
+ },
+ {
+  "palabra": "Si",
+  "inicio": 4.52,
+  "fin": 4.82
+ },
+ {
+  "palabra": "una",
+  "inicio": 4.82,
+  "fin": 4.96
+ },
+ {
+  "palabra": "chimenea",
+  "inicio": 4.96,
+  "fin": 5.38
+ },
+ {
+  "palabra": "echa",
+  "inicio": 5.38,
+  "fin": 5.54
+ },
+ {
+  "palabra": "humo,",
+  "inicio": 5.54,
+  "fin": 5.84
+ },
+ {
+  "palabra": "los",
+  "inicio": 6.08,
+  "fin": 6.14
+ },
+ {
+  "palabra": "guardias",
+  "inicio": 6.14,
+  "fin": 6.46
+ },
+ {
+  "palabra": "la",
+  "inicio": 6.46,
+  "fin": 6.64
+ },
+ {
+  "palabra": "tapan",
+  "inicio": 6.64,
+  "fin": 6.92
+ },
+ {
+  "palabra": "con",
+  "inicio": 6.92,
+  "fin": 7.06
+ },
+ {
+  "palabra": "nieve.",
+  "inicio": 7.06,
+  "fin": 7.36
+ },
+ {
+  "palabra": "Pero",
+  "inicio": 8.3,
+  "fin": 8.6
+ },
+ {
+  "palabra": "Nilo",
+  "inicio": 8.6,
+  "fin": 8.82
+ },
+ {
+  "palabra": "encontró",
+  "inicio": 8.82,
+  "fin": 9.3
+ },
+ {
+  "palabra": "una",
+  "inicio": 9.3,
+  "fin": 9.46
+ },
+ {
+  "palabra": "brasa",
+  "inicio": 9.46,
+  "fin": 9.76
+ },
+ {
+  "palabra": "y",
+  "inicio": 9.76,
+  "fin": 10.2
+ },
+ {
+  "palabra": "su",
+  "inicio": 10.2,
+  "fin": 10.32
+ },
+ {
+  "palabra": "abuela",
+  "inicio": 10.32,
+  "fin": 10.58
+ },
+ {
+  "palabra": "temblaba",
+  "inicio": 10.58,
+  "fin": 11.0
+ },
+ {
+  "palabra": "de",
+  "inicio": 11.0,
+  "fin": 11.18
+ },
+ {
+  "palabra": "frío.",
+  "inicio": 11.18,
+  "fin": 11.42
+ },
+ {
+  "palabra": "Sopló",
+  "inicio": 12.58,
+  "fin": 13.1
+ },
+ {
+  "palabra": "y",
+  "inicio": 13.1,
+  "fin": 13.44
+ },
+ {
+  "palabra": "se",
+  "inicio": 13.44,
+  "fin": 13.54
+ },
+ {
+  "palabra": "hizo",
+  "inicio": 13.54,
+  "fin": 13.76
+ },
+ {
+  "palabra": "la",
+  "inicio": 13.76,
+  "fin": 13.92
+ },
+ {
+  "palabra": "llama.",
+  "inicio": 13.92,
+  "fin": 14.14
+ },
+ {
+  "palabra": "El",
+  "inicio": 15.64,
+  "fin": 15.8
+ },
+ {
+  "palabra": "pueblo",
+  "inicio": 15.8,
+  "fin": 16.06
+ },
+ {
+  "palabra": "entero",
+  "inicio": 16.06,
+  "fin": 16.5
+ },
+ {
+  "palabra": "vino",
+  "inicio": 16.5,
+  "fin": 16.72
+ },
+ {
+  "palabra": "a",
+  "inicio": 16.72,
+  "fin": 16.9
+ },
+ {
+  "palabra": "apagarla.",
+  "inicio": 16.9,
+  "fin": 17.24
+ },
+ {
+  "palabra": "y",
+  "inicio": 18.5,
+  "fin": 18.82
+ },
+ {
+  "palabra": "se",
+  "inicio": 18.82,
+  "fin": 18.92
+ },
+ {
+  "palabra": "quedó",
+  "inicio": 18.92,
+  "fin": 19.14
+ },
+ {
+  "palabra": "a",
+  "inicio": 19.14,
+  "fin": 19.22
+ },
+ {
+  "palabra": "calentarse",
+  "inicio": 19.22,
+  "fin": 19.68
+ },
+ {
+  "palabra": "las",
+  "inicio": 19.68,
+  "fin": 19.82
+ },
+ {
+  "palabra": "manos.",
+  "inicio": 19.82,
+  "fin": 20.12
+ }
+]
